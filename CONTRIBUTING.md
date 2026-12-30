@@ -62,7 +62,9 @@ Then add its folder to the root `CMakeLists.txt`, its identity and parameters to
 
 ## Publishing a release
 
-Releases are built by CI, never on someone's computer. Once `main` passes CI, tag it and push the tag:
+Releases are built by CI, never on someone's computer. First set the version in the root `CMakeLists.txt`
+to match the tag, through a pull request: it is the version hosts show. Once `main` passes CI, tag it and push
+the tag:
 
 ```
 git tag v0.1.0
