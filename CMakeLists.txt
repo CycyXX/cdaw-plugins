@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.25)
 
-project(cdaw_plugins VERSION 0.1.0 LANGUAGES C CXX)
+project(cdaw_plugins VERSION 0.2.0 LANGUAGES C CXX)
 
 # Builds on its own (with the JUCE in third_party/JUCE), or as a part of CDAW
 # (add_subdirectory, using the JUCE CDAW already has).
